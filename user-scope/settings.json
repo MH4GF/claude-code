@@ -9,7 +9,9 @@
     "defaultMode": "auto",
     "allow": [
       "Bash(gh workflow run terraform.yml*)",
-      "Bash(gh workflow run deploy.yml*)"
+      "Bash(gh workflow run deploy.yml*)",
+      "mcp__claude-code-remote__send_message",
+      "SendMessage"
     ]
   },
   "model": "opus[1m]",
