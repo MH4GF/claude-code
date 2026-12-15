@@ -11,6 +11,7 @@
       "Bash(gh workflow run terraform.yml*)",
       "Bash(gh workflow run deploy.yml*)",
       "mcp__claude-code-remote__send_message",
+      "mcp__claude-code-remote__create_trigger",
       "SendMessage"
     ]
   },
